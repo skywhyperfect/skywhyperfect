@@ -29,7 +29,7 @@
 | [🌊 Сыр Сақшысы](https://github.com/skywhyperfect/pokoyo67murmur) · [demo](https://pokoyo67murmur.vercel.app) | Flood forecast, emergency HQ dashboard, alerts in Kazakh and Russian | Next.js · TypeScript · Supabase |
 | [🥇 GosCheckAI](https://github.com/skywhyperfect/GosCheckAI) · [demo](https://goscheck-ai.vercel.app) | Finds corruption risk in government tenders | AI · Vercel |
 | [🏆 Покойо](https://github.com/skywhyperfect/67ais-hack-winner) | School management through chat bots, RAG on regulations, smart timetables | FastAPI · React · RAG |
-| [☀️ Sun Proactive](https://github.com/skywhyperfect/mm) | Volunteer task exchange with semantic matching | Next.js · Supabase · pgvector |
+| [☀️ Sun Proactive](https://github.com/skywhyperfect/sun-proactive) | Volunteer task exchange with semantic matching | Next.js · Supabase · pgvector |
 | [🌾 AgroScore KZ](https://github.com/skywhyperfect/agroscore-kz) | Merit-based livestock subsidy scoring with SHAP explanations | Python · ML · Streamlit |
 | [🛡️ AI Media Watch](https://github.com/skywhyperfect/ai-media-watch) | Flags scam, betting and pyramid accounts on social media | React · Express · Gemini |
 | [🤟 SignQazaq](https://github.com/skywhyperfect/SignQazaq) | Kazakh sign language to speech in real time | Python · MediaPipe · OpenCV |
