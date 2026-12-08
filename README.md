@@ -27,6 +27,7 @@ Small things people actually use. Everything runs on your own device, code is op
 
 | Tool | What it does | Stack |
 |---|---|---|
+| [₸ Чек за Kaspi](https://github.com/skywhyperfect/chek-kaspi) · [open](https://chek-kaspi.vercel.app) | Where your money went this year: reads a Kaspi Gold PDF statement in the browser and turns it into cards and a banknote-style cheque. Spending battle with friends | HTML · CSS · JS · pdf.js |
 | [🧾 Чек за TikTok](https://github.com/skywhyperfect/chek-tiktok) · [open](https://chek-tiktok.vercel.app) | Your TikTok year as Wrapped-style cards and a receipt: hours spent, top day, night scrolling. Challenge a friend to a battle | HTML · CSS · JS |
 | [🧹 TikTok Repost Cleaner](https://github.com/skywhyperfect/tiktok-repost-cleaner) | Deletes every TikTok repost with one terminal command | Node.js · Playwright |
 
